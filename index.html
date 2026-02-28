@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student & Staff Services – University of Ghana</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════
+       UTILITY TOP BAR  (mirrors ug.edu.gh)
+  ══════════════════════════════════════════ -->
+  <div class="util-bar">
+    <div class="ug-container util-bar__inner">
+      <div class="util-bar__left">
+        <a href="#">Students</a>
+        <a href="#">Alumni</a>
+        <a href="#">Faculty &amp; Staff</a>
+        <a href="#">MIS Web</a>
+      </div>
+      <div class="util-bar__right">
+        <a href="#" class="util-bar__give">Give to UG</a>
+        <a href="#">Search</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════
+       MAIN HEADER
+  ══════════════════════════════════════════ -->
+  <header class="site-header" id="siteHeader">
+    <div class="ug-container site-header__inner">
+
+      <!-- UG Crest + Name -->
+      <a href="#" class="ug-logo">
+        <img
+          src="https://www.ug.edu.gh/themes/custom/ugtheme/logo.svg"
+          alt="University of Ghana"
+          class="ug-logo-img"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        />
+        <!-- Fallback if logo can't load (offline) -->
+        <div class="ug-logo__fallback" style="display:none;">
+          <div class="ug-logo__fallback-crest">UG</div>
+          <div class="ug-logo__text">
+            <span class="ug-logo__university">University of Ghana</span>
+            <span class="ug-logo__location">Legon</span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Right side: dept label + mobile toggle -->
+      <div class="site-header__right">
+        <div class="dept-label">
+          <span class="dept-label__unit">Student &amp; Staff Services</span>
+          <span class="dept-label__division">Administrative Services Directorate</span>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- ── MAIN NAV ── -->
+    <nav class="main-nav" id="mainNav">
+      <div class="ug-container">
+        <ul class="main-nav__list" id="navList">
+          <li class="main-nav__item main-nav__item--active"><a href="#home">Home</a></li>
+          <li class="main-nav__item main-nav__item--has-drop">
+            <a href="#services">Services <span class="nav-arrow">&#9660;</span></a>
+            <ul class="nav-dropdown">
+              <li><a href="#student-services">Student Services</a></li>
+              <li><a href="#staff-services">Staff Services</a></li>
+              <li><a href="#finance">Finance &amp; Fees</a></li>
+              <li><a href="#health">Health &amp; Wellness</a></li>
+            </ul>
+          </li>
+          <li class="main-nav__item"><a href="#portals">Portals</a></li>
+          <li class="main-nav__item"><a href="#news">News</a></li>
+          <li class="main-nav__item"><a href="#faq">FAQ</a></li>
+          <li class="main-nav__item"><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ══════════════════════════════════════════
+         HERO BANNER
+    ══════════════════════════════════════════ -->
+    <section class="hero" id="home">
+      <div class="hero__overlay"></div>
+      <div class="ug-container hero__inner">
+        <div class="hero__content">
+          <p class="hero__eyebrow">University of Ghana — Legon</p>
+          <h1 class="hero__title">Student &amp; Staff<br/>Services</h1>
+          <p class="hero__sub">Your one-stop hub for administrative support, portals, and resources at the University of Ghana.</p>
+          <div class="hero__btns">
+            <a href="#portals" class="ug-btn ug-btn--gold">Access Portals</a>
+            <a href="#services" class="ug-btn ug-btn--outline-white">Our Services</a>
+          </div>
+        </div>
+      </div>
+      <!-- Angled cut -->
+      <div class="hero__cut"></div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         ANNOUNCEMENT TICKER
+    ══════════════════════════════════════════ -->
+    <div class="ticker-bar">
+      <div class="ug-container ticker-bar__inner">
+        <span class="ticker-bar__label">NOTICES</span>
+        <div class="ticker-wrapper">
+          <div class="ticker-track" id="tickerTrack">
+            <span>2025/2026 Course Registration Deadline: 15 March 2026&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+            <span>Second Semester Fee Payment Extended to 20 March 2026&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+            <span>Annual Staff Appraisal Opens 1 April 2026&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+            <span>Free Mental Health Week: 3–7 March 2026 — UG Counselling Centre&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+            <span>2025/2026 Course Registration Deadline: 15 March 2026&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+            <span>Second Semester Fee Payment Extended to 20 March 2026&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════════
+         PORTAL QUICK ACCESS
+    ══════════════════════════════════════════ -->
+    <section class="portals-section" id="portals">
+      <div class="ug-container">
+        <div class="section-head">
+          <h2 class="section-title">Quick Portal Access</h2>
+          <div class="ug-divider"></div>
+        </div>
+
+        <div class="portal-grid">
+          <a href="student-portal.html" class="portal-card">
+            <div class="portal-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="36" height="36">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>
+              </svg>
+            </div>
+            <h3>Student Portal</h3>
+            <p>Registration, results, academic records &amp; more</p>
+            <span class="portal-card__link">Login &rarr;</span>
+          </a>
+
+          <a href="staff-intranet.html" class="portal-card">
+            <div class="portal-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="36" height="36">
+                <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-4 0v2M12 12v4M10 14h4"/>
+              </svg>
+            </div>
+            <h3>Staff Intranet</h3>
+            <p>Payroll, HR self-service &amp; staff resources</p>
+            <span class="portal-card__link">Login &rarr;</span>
+          </a>
+
+          <a href="fee-payment.html" class="portal-card">
+            <div class="portal-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="36" height="36">
+                <rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>
+              </svg>
+            </div>
+            <h3>Fee Payment</h3>
+            <p>Pay tuition, download receipts &amp; statements</p>
+            <span class="portal-card__link">Pay Now &rarr;</span>
+          </a>
+
+          <a href="forms-documents.html" class="portal-card">
+            <div class="portal-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="36" height="36">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+              </svg>
+            </div>
+            <h3>Forms &amp; Documents</h3>
+            <p>Download official forms, letters &amp; certificates</p>
+            <span class="portal-card__link">Download &rarr;</span>
+          </a>
+
+          <a href="email.html" class="portal-card">
+            <div class="portal-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="36" height="36">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <h3>UG Email</h3>
+            <p>Access your institutional email account</p>
+            <span class="portal-card__link">Open Mail &rarr;</span>
+          </a>
+
+          <a href="it-support.html" class="portal-card">
+            <div class="portal-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="36" height="36">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              </svg>
+            </div>
+            <h3>IT Support</h3>
+            <p>Log tickets, request software &amp; get help</p>
+            <span class="portal-card__link">Submit &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         SERVICES
+    ══════════════════════════════════════════ -->
+    <section class="services-section" id="services">
+      <div class="ug-container">
+        <div class="section-head section-head--light">
+          <h2 class="section-title section-title--light">Our Services</h2>
+          <div class="ug-divider ug-divider--gold"></div>
+          <p class="section-sub">Comprehensive support for every stage of your academic and professional journey at UG.</p>
+        </div>
+
+        <!-- Tab bar -->
+        <div class="svc-tabs">
+          <button class="svc-tab svc-tab--active" data-panel="students">Students</button>
+          <button class="svc-tab" data-panel="staff">Staff</button>
+          <button class="svc-tab" data-panel="finance">Finance</button>
+          <button class="svc-tab" data-panel="health">Health &amp; Wellness</button>
+        </div>
+
+        <!-- STUDENTS -->
+        <div class="svc-panel svc-panel--active" id="panel-students" id="student-services">
+          <div class="svc-grid">
+            <div class="svc-card"><div class="svc-card__num">01</div><h3>Course Registration</h3><p>Register and manage your semester courses through the academic portal before the deadline.</p><a href="#">Access Portal &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">02</div><h3>Transcripts &amp; Certificates</h3><p>Request official transcripts, attestation letters, and degree certificates online.</p><a href="#">Request &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">03</div><h3>Hall Accommodation</h3><p>Apply for on-campus housing, view room allocations and hall notice boards.</p><a href="#">Apply &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">04</div><h3>Scholarships &amp; Bursaries</h3><p>Discover funding opportunities, bursary applications, and loan schemes available to students.</p><a href="#">Explore &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">05</div><h3>Student ID Card</h3><p>Apply for, replace, or renew your official University of Ghana identity card.</p><a href="#">Apply &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">06</div><h3>Exam Timetable</h3><p>View your personal examination timetable and submit deferral requests online.</p><a href="#">View &rarr;</a></div>
+          </div>
+        </div>
+
+        <!-- STAFF -->
+        <div class="svc-panel" id="panel-staff" id="staff-services">
+          <div class="svc-grid">
+            <div class="svc-card"><div class="svc-card__num">01</div><h3>HR Self-Service</h3><p>Manage leave requests, update personal details, and access employment records.</p><a href="#">Access &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">02</div><h3>Payroll &amp; Payslips</h3><p>Download monthly payslips, verify salary details and pension contributions.</p><a href="#">View &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">03</div><h3>Performance Appraisal</h3><p>Submit and review annual staff performance evaluations through the online portal.</p><a href="#">Start &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">04</div><h3>Training &amp; Development</h3><p>Browse workshops, CPD programmes, and online courses for professional growth.</p><a href="#">Browse &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">05</div><h3>Staff Email</h3><p>Access your institutional email account and manage mailing list subscriptions.</p><a href="#">Login &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">06</div><h3>IT Support Desk</h3><p>Log IT service requests, report incidents, and request software licences.</p><a href="#">Submit &rarr;</a></div>
+          </div>
+        </div>
+
+        <!-- FINANCE -->
+        <div class="svc-panel" id="panel-finance" id="finance">
+          <div class="svc-grid">
+            <div class="svc-card"><div class="svc-card__num">01</div><h3>Pay School Fees</h3><p>Make secure online tuition and examination fee payments via approved channels.</p><a href="#">Pay Now &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">02</div><h3>Fee Receipts</h3><p>Download official payment receipts and fee clearance letters instantly.</p><a href="#">Download &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">03</div><h3>Student Loans (SLTF)</h3><p>Apply for and manage your StudentLoansTrust Fund loan account online.</p><a href="#">Apply &rarr;</a></div>
+          </div>
+        </div>
+
+        <!-- HEALTH -->
+        <div class="svc-panel" id="panel-health" id="health">
+          <div class="svc-grid">
+            <div class="svc-card"><div class="svc-card__num">01</div><h3>Health Centre</h3><p>Book medical appointments at the University of Ghana Health Centre.</p><a href="#">Book &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">02</div><h3>Counselling Services</h3><p>Access confidential mental health and wellbeing counselling on campus.</p><a href="#">Schedule &rarr;</a></div>
+            <div class="svc-card"><div class="svc-card__num">03</div><h3>NHIS Registration</h3><p>Register or renew your National Health Insurance Scheme membership at UG.</p><a href="#">Register &rarr;</a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         STATS
+    ══════════════════════════════════════════ -->
+    <section class="stats-section">
+      <div class="ug-container stats-grid">
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="40000">0</span>
+          <span class="stat-item__label">Students Enrolled</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="5200">0</span>
+          <span class="stat-item__label">Staff Members</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="120">0</span>
+          <span class="stat-item__label">Online Services</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-item__num" data-target="76">0</span>
+          <span class="stat-item__label">Years of Excellence</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         NEWS & ANNOUNCEMENTS
+    ══════════════════════════════════════════ -->
+    <section class="news-section" id="news">
+      <div class="ug-container">
+        <div class="section-head">
+          <h2 class="section-title">News &amp; Announcements</h2>
+          <div class="ug-divider"></div>
+        </div>
+
+        <div class="news-layout">
+          <!-- Featured — real UG graduation photo -->
+          <article class="news-featured">
+            <div class="news-featured__img-wrap">
+              <img
+                src="https://www.ug.edu.gh/sites/default/files/2026-02/261A1146.jpg"
+                alt="Over 15,000 graduate at University of Ghana February 2026 Congregation"
+                class="news-featured__img"
+                onerror="this.parentElement.style.background='var(--ug-nav-bg)';this.style.display='none';"
+              />
+            </div>
+            <div class="news-featured__body">
+              <span class="news-tag">Announcement</span>
+              <h3>Over 15,000 Graduate at University of Ghana February 2026 Congregation</h3>
+              <p>The University of Ghana held its February 2026 Congregation ceremonies, conferring degrees on over 15,000 graduands across all colleges. The Vice-Chancellor congratulated all graduating students on their achievement.</p>
+              <div class="news-meta">
+                <span class="news-date">28 February 2026</span>
+                <a href="https://www.ug.edu.gh/news" target="_blank" rel="noopener" class="news-readmore">Read more &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Side cards — real UG news stories with images -->
+          <div class="news-aside">
+
+            <article class="news-item news-item--has-img">
+              <img
+                src="https://www.ug.edu.gh/sites/default/files/2026-02/QS%20RANKING%20BANNER.jpg.jpeg"
+                alt="UG ranked best in Ghana and West Africa"
+                class="news-item__img"
+                onerror="this.style.display='none';"
+              />
+              <div class="news-item__content">
+                <span class="news-tag news-tag--gold">Rankings</span>
+                <h4>UG Ranked Best in Ghana &amp; West Africa, 8th in Sub-Saharan Africa</h4>
+                <p>The University of Ghana has been ranked the best university in Ghana and West Africa by the latest QS World University Rankings.</p>
+                <div class="news-meta">
+                  <span class="news-date">25 Feb 2026</span>
+                  <a href="https://www.ug.edu.gh/news" target="_blank" rel="noopener" class="news-readmore">Read more &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="news-item news-item--has-img">
+              <img
+                src="https://www.ug.edu.gh/sites/default/files/2026-02/261A9250.jpg"
+                alt="UG Matriculation 2025/2026"
+                class="news-item__img"
+                onerror="this.style.display='none';"
+              />
+              <div class="news-item__content">
+                <span class="news-tag">Academic</span>
+                <h4>UG Matriculates Over 16,000 Fresh Students for 2025/2026</h4>
+                <p>The University of Ghana formally welcomed over 16,000 new students during the 2025/2026 matriculation ceremony held on the Legon campus.</p>
+                <div class="news-meta">
+                  <span class="news-date">22 Feb 2026</span>
+                  <a href="https://www.ug.edu.gh/news" target="_blank" rel="noopener" class="news-readmore">Read more &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="news-item news-item--has-img">
+              <img
+                src="https://www.ug.edu.gh/sites/default/files/2026-02/IMG20246.jpg"
+                alt="New Sample Reception Centre at NMIMR"
+                class="news-item__img"
+                onerror="this.style.display='none';"
+              />
+              <div class="news-item__content">
+                <span class="news-tag news-tag--teal">Research</span>
+                <h4>New Sample Reception Centre Commissioned at NMIMR</h4>
+                <p>A new Sample Reception Centre has been commissioned at the Noguchi Memorial Institute for Medical Research to strengthen disease surveillance across Ghana.</p>
+                <div class="news-meta">
+                  <span class="news-date">20 Feb 2026</span>
+                  <a href="https://www.ug.edu.gh/news" target="_blank" rel="noopener" class="news-readmore">Read more &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="news-footer">
+          <a href="#" class="ug-btn ug-btn--blue-outline">View All Announcements</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         FAQ
+    ══════════════════════════════════════════ -->
+    <section class="faq-section" id="faq">
+      <div class="ug-container faq-layout">
+
+        <div class="faq-intro">
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <div class="ug-divider"></div>
+          <p>Find quick answers to the most common questions about our services. Need more help? Our support team is here for you.</p>
+          <a href="#contact" class="ug-btn ug-btn--blue" style="margin-top:1.5rem;">Contact Support</a>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q">How do I register for courses online?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Log in to the <strong>Student Portal</strong> with your student ID and PIN. Navigate to <em>Academic → Course Registration</em> and follow the prompts to select and confirm your semester courses.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">Where can I get a fee payment receipt?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Receipts are automatically generated after successful payment. Log in to the Student Portal, go to <em>Finance → Payment History</em>, and click <strong>Download Receipt</strong> next to any transaction.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How do I apply for a hall of residence?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Accommodation applications open at the start of each academic year. Visit the <em>Accommodation</em> section in the Student Portal during the application window and rank your preferred halls.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How do I request an official transcript?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Submit a transcript request through the Student Portal under <em>Records → Transcript Request</em>. Standard processing takes 5–7 business days. Expedited requests may attract an additional fee.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">I forgot my student portal password. What do I do?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Click <strong>Forgot Password</strong> on the login page. A reset link will be sent to your registered university email. If you no longer have access, visit the IT Helpdesk in person with your student ID card.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q">How do staff access their payslips?<span class="faq-icon">+</span></button>
+            <div class="faq-a"><p>Log in to the <strong>Staff Intranet</strong>, then navigate to <em>Finance → My Payslips</em>. Payslips are uploaded monthly. Contact HR if a payslip is missing or if there are discrepancies.</p></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════
+         CONTACT
+    ══════════════════════════════════════════ -->
+    <section class="contact-section" id="contact">
+      <div class="ug-container contact-layout">
+
+        <div class="contact-info">
+          <h2 class="section-title section-title--light">Contact Us</h2>
+          <div class="ug-divider ug-divider--gold"></div>
+          <p style="color:rgba(255,255,255,.8); margin-bottom:2rem; line-height:1.7;">
+            Our support team is available Monday to Friday, 8:00 AM – 5:00 PM GMT. We aim to respond to all enquiries within one working day.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div><strong>Address</strong><p>STS Building, University of Ghana, Legon, Accra, Ghana</p></div>
+            </div>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.49 2 2 0 0 1 3.59 1.27h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div><strong>Telephone</strong><p>+233 30 250 0381</p></div>
+            </div>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <div><strong>Email</strong><p>sts@ug.edu.gh</p></div>
+            </div>
+            <div class="contact-detail">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div><strong>Office Hours</strong><p>Monday – Friday: 8:00 AM – 5:00 PM</p></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" onsubmit="handleContactSubmit(event)">
+          <h3>Send Us a Message</h3>
+          <div class="field-row">
+            <div class="field-group">
+              <label for="fname">Full Name *</label>
+              <input type="text" id="fname" placeholder="e.g. Ama Owusu" required />
+            </div>
+            <div class="field-group">
+              <label for="fid">Student/Staff ID</label>
+              <input type="text" id="fid" placeholder="e.g. 10001234" />
+            </div>
+          </div>
+          <div class="field-group">
+            <label for="femail">Email Address *</label>
+            <input type="email" id="femail" placeholder="you@ug.edu.gh" required />
+          </div>
+          <div class="field-group">
+            <label for="fcat">Category</label>
+            <select id="fcat">
+              <option value="">Select a category</option>
+              <option>Student Services</option>
+              <option>Staff HR &amp; Payroll</option>
+              <option>Finance &amp; Fees</option>
+              <option>IT Support</option>
+              <option>Health Services</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="fmsg">Message *</label>
+            <textarea id="fmsg" rows="4" placeholder="Please describe your query or issue…" required></textarea>
+          </div>
+          <button type="submit" class="ug-btn ug-btn--gold" style="width:100%; justify-content:center;">Submit Enquiry</button>
+          <div id="formSuccess" class="form-success" style="display:none;">
+            &#10003; Your message has been received. We will respond within one working day.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ══════════════════════════════════════════
+       FOOTER  (mirrors ug.edu.gh footer)
+  ══════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <div class="ug-container site-footer__grid">
+
+        <!-- Brand col -->
+        <div class="sf-brand">
+          <a href="#" class="ug-logo ug-logo--white">
+            <img
+              src="https://www.ug.edu.gh/themes/custom/ugtheme/logo.svg"
+              alt="University of Ghana"
+              class="ug-logo-img ug-logo-img--white"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <!-- Fallback -->
+            <div class="ug-logo__fallback" style="display:none;">
+              <div class="ug-logo__fallback-crest" style="color:#B69A64; border-color:#B69A64;">UG</div>
+              <div class="ug-logo__text">
+                <span class="ug-logo__university" style="color:#fff;">University of Ghana</span>
+                <span class="ug-logo__location" style="color:#B69A64;">Legon</span>
+              </div>
+            </div>
+          </a>
+          <p class="sf-brand__tagline">Empowering academic excellence through seamless service delivery to students and staff.</p>
+          <div class="sf-social">
+            <a href="#" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter/X" title="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M4 4l16 16M4 20L20 4"/></svg>
+            </a>
+            <a href="#" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" title="YouTube">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.4a2.78 2.78 0 0 0 1.95-1.97A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="#003082"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Students col -->
+        <div class="sf-col">
+          <h4>Students</h4>
+          <ul>
+            <li><a href="#">Student Portal</a></li>
+            <li><a href="#">Course Registration</a></li>
+            <li><a href="#">Exam Timetable</a></li>
+            <li><a href="#">Accommodation</a></li>
+            <li><a href="#">Scholarships</a></li>
+            <li><a href="#">Student ID Card</a></li>
+          </ul>
+        </div>
+
+        <!-- Staff col -->
+        <div class="sf-col">
+          <h4>Staff</h4>
+          <ul>
+            <li><a href="#">Staff Intranet</a></li>
+            <li><a href="#">Payroll &amp; Payslips</a></li>
+            <li><a href="#">HR Self-Service</a></li>
+            <li><a href="#">Training</a></li>
+            <li><a href="#">Performance Appraisal</a></li>
+            <li><a href="#">IT Support</a></li>
+          </ul>
+        </div>
+
+        <!-- UG Links col -->
+        <div class="sf-col">
+          <h4>UG Links</h4>
+          <ul>
+            <li><a href="#">UG Main Website</a></li>
+            <li><a href="#">UG Library (Balme)</a></li>
+            <li><a href="#">UG Health Centre</a></li>
+            <li><a href="#">Fee Payment</a></li>
+            <li><a href="#">About UG</a></li>
+            <li><a href="#">Contact Admissions</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <div class="ug-container site-footer__bottom-inner">
+        <p>&copy; 2026 University of Ghana, Legon. All rights reserved.</p>
+        <div class="sf-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Accessibility</a>
+          <a href="#">Disclaimer</a>
+          <a href="#">Sitemap</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staff Intranet – University of Ghana</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="pages.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="util-bar">
+    <div class="ug-container util-bar__inner">
+      <div class="util-bar__left">
+        <a href="student-portal.html">Students</a>
+        <a href="#">Alumni</a>
+        <a href="staff-intranet.html">Faculty &amp; Staff</a>
+        <a href="#">MIS Web</a>
+      </div>
+      <div class="util-bar__right">
+        <a href="#" class="util-bar__give">Give to UG</a>
+        <a href="#">Search</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="ug-container site-header__inner">
+      <a href="index.html" class="ug-logo">
+        <img src="https://www.ug.edu.gh/themes/custom/ugtheme/logo.svg" alt="University of Ghana" class="ug-logo-img"
+          onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+        <div class="ug-logo__fallback" style="display:none;">
+          <div class="ug-logo__fallback-crest">UG</div>
+          <div class="ug-logo__text"><span class="ug-logo__university">University of Ghana</span><span class="ug-logo__location">Legon</span></div>
+        </div>
+      </a>
+      <div class="site-header__right">
+        <div class="dept-label">
+          <span class="dept-label__unit">Staff Intranet</span>
+          <span class="dept-label__division">Human Resources Directorate</span>
+        </div>
+        <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+    <nav class="main-nav" id="mainNav">
+      <div class="ug-container">
+        <ul class="main-nav__list">
+          <li class="main-nav__item"><a href="index.html">Home</a></li>
+          <li class="main-nav__item"><a href="student-portal.html">Student Portal</a></li>
+          <li class="main-nav__item main-nav__item--active"><a href="staff-intranet.html">Staff Intranet</a></li>
+          <li class="main-nav__item"><a href="fee-payment.html">Fee Payment</a></li>
+          <li class="main-nav__item"><a href="forms-documents.html">Forms</a></li>
+          <li class="main-nav__item"><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <div class="page-hero page-hero--dark">
+    <div class="ug-container page-hero__inner">
+      <nav class="breadcrumb"><a href="index.html">Home</a> <span>/</span> <span>Staff Intranet</span></nav>
+      <h1>Staff Intranet</h1>
+      <p>HR self-service, payroll, training and all staff resources at the University of Ghana.</p>
+    </div>
+  </div>
+
+  <main class="page-main">
+    <div class="ug-container">
+
+      <div class="login-banner">
+        <div class="login-banner__text">
+          <h3>Staff Login</h3>
+          <p>Sign in with your staff ID and password to access personalised HR services.</p>
+        </div>
+        <div class="login-banner__actions">
+          <a href="#" class="ug-btn ug-btn--gold">Login to Intranet</a>
+          <a href="it-support.html" class="ug-btn ug-btn--blue-outline">Reset Password</a>
+        </div>
+      </div>
+
+      <section class="page-section">
+        <h2 class="page-section__title"><span class="page-section__icon">👤</span> Human Resources</h2>
+        <div class="link-grid">
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🏖️</div>
+            <h3>Leave Application</h3>
+            <p>Apply for annual, sick, maternity/paternity, or compassionate leave online.</p>
+            <span class="link-card__action">Apply &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">📋</div>
+            <h3>Personal Details</h3>
+            <p>Update your contact information, emergency contacts, and next-of-kin details.</p>
+            <span class="link-card__action">Update &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">📁</div>
+            <h3>Employment Records</h3>
+            <p>View your employment history, job grade, and appointment letters.</p>
+            <span class="link-card__action">View &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">⭐</div>
+            <h3>Performance Appraisal</h3>
+            <p>Complete your annual self-appraisal and review ratings from your line manager.</p>
+            <span class="link-card__action">Start &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🔏</div>
+            <h3>Contract &amp; Appointment</h3>
+            <p>Access your latest contract, confirmation letters, and promotion documents.</p>
+            <span class="link-card__action">View &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🎗️</div>
+            <h3>Grievance &amp; Disciplinary</h3>
+            <p>Submit a formal grievance or view university disciplinary procedures.</p>
+            <span class="link-card__action">Access &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <h2 class="page-section__title"><span class="page-section__icon">💵</span> Payroll &amp; Finance</h2>
+        <div class="link-grid">
+          <a href="#" class="link-card">
+            <div class="link-card__icon">💰</div>
+            <h3>Monthly Payslips</h3>
+            <p>Download your current and archived monthly payslips in PDF format.</p>
+            <span class="link-card__action">Download &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🏧</div>
+            <h3>Salary Advance</h3>
+            <p>Apply for a salary advance and track the status of your application.</p>
+            <span class="link-card__action">Apply &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🏦</div>
+            <h3>Pension &amp; SSNIT</h3>
+            <p>View your SSNIT contribution statements and pension fund details.</p>
+            <span class="link-card__action">View &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">📊</div>
+            <h3>Tax Certificate (P9)</h3>
+            <p>Download your annual P9 tax deduction certificate for income tax returns.</p>
+            <span class="link-card__action">Download &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <h2 class="page-section__title"><span class="page-section__icon">📚</span> Training &amp; Development</h2>
+        <div class="link-grid">
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🖥️</div>
+            <h3>Online Courses (LMS)</h3>
+            <p>Access the university's Learning Management System for self-paced professional courses.</p>
+            <span class="link-card__action">Learn &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🗓️</div>
+            <h3>Workshops &amp; Seminars</h3>
+            <p>Browse and register for upcoming staff workshops, CPD sessions, and seminars.</p>
+            <span class="link-card__action">Register &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🎓</div>
+            <h3>Study Leave</h3>
+            <p>Apply for study leave with or without pay to pursue higher qualifications.</p>
+            <span class="link-card__action">Apply &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">🌍</div>
+            <h3>Conference &amp; Travel</h3>
+            <p>Request approval for academic conferences and official university travel.</p>
+            <span class="link-card__action">Request &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="page-section">
+        <h2 class="page-section__title"><span class="page-section__icon">🛠️</span> Tools &amp; Resources</h2>
+        <div class="link-grid">
+          <a href="email.html" class="link-card">
+            <div class="link-card__icon">📧</div>
+            <h3>Staff Email</h3>
+            <p>Access your @ug.edu.gh institutional email and mailing list subscriptions.</p>
+            <span class="link-card__action">Open Email &rarr;</span>
+          </a>
+          <a href="it-support.html" class="link-card">
+            <div class="link-card__icon">🔧</div>
+            <h3>IT Support</h3>
+            <p>Log IT tickets, request software, and get technical help desk assistance.</p>
+            <span class="link-card__action">Submit Ticket &rarr;</span>
+          </a>
+          <a href="forms-documents.html" class="link-card">
+            <div class="link-card__icon">📄</div>
+            <h3>HR Forms</h3>
+            <p>Download HR forms including leave forms, claim forms, and clearance documents.</p>
+            <span class="link-card__action">Download &rarr;</span>
+          </a>
+          <a href="#" class="link-card">
+            <div class="link-card__icon">📰</div>
+            <h3>Staff Notices</h3>
+            <p>Read official circulars, memos, and policy updates from university management.</p>
+            <span class="link-card__action">Read &rarr;</span>
+          </a>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <div class="ug-container site-footer__grid">
+        <div class="sf-brand">
+          <a href="index.html" class="ug-logo ug-logo--white">
+            <img src="https://www.ug.edu.gh/themes/custom/ugtheme/logo.svg" alt="University of Ghana"
+              class="ug-logo-img ug-logo-img--white"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="ug-logo__fallback" style="display:none;">
+              <div class="ug-logo__fallback-crest" style="color:#B69A64;border-color:#B69A64;">UG</div>
+              <div class="ug-logo__text"><span class="ug-logo__university" style="color:#fff;">University of Ghana</span><span class="ug-logo__location" style="color:#B69A64;">Legon</span></div>
+            </div>
+          </a>
+          <p class="sf-brand__tagline">Empowering academic excellence through seamless service delivery.</p>
+        </div>
+        <div class="sf-col"><h4>Students</h4><ul>
+          <li><a href="student-portal.html">Student Portal</a></li>
+          <li><a href="#">Course Registration</a></li>
+          <li><a href="#">Accommodation</a></li>
+          <li><a href="fee-payment.html">Fee Payment</a></li>
+        </ul></div>
+        <div class="sf-col"><h4>Staff</h4><ul>
+          <li><a href="staff-intranet.html">Staff Intranet</a></li>
+          <li><a href="#">Payroll</a></li>
+          <li><a href="#">HR Self-Service</a></li>
+          <li><a href="it-support.html">IT Support</a></li>
+        </ul></div>
+        <div class="sf-col"><h4>Quick Links</h4><ul>
+          <li><a href="forms-documents.html">Forms &amp; Documents</a></li>
+          <li><a href="email.html">UG Email</a></li>
+          <li><a href="index.html#contact">Contact Us</a></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <div class="ug-container site-footer__bottom-inner">
+        <p>&copy; 2026 University of Ghana, Legon. All rights reserved.</p>
+        <div class="sf-bottom-links"><a href="#">Privacy Policy</a><a href="#">Accessibility</a><a href="#">Sitemap</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="pages.js"></script>
+</body>
+</html>
